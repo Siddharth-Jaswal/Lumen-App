@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
   <img src="assets/lumen.png" width="96" alt="Lumen Logo" />
   <h1>Lumen</h1>
   <p>Ultra-lightweight, native Windows 10/11 Spotlight launcher with offline OCR, tagged text/image clipboard stash, and live browser tab switching.</p>
@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/binary-~10.1%20MB%20standalone-18181B?style=flat-square" alt="~10.1 MB standalone" />
     <img src="https://img.shields.io/badge/idle%20RAM-%3C25%20MB-18181B?style=flat-square" alt="<25 MB idle RAM" />
     <a href="https://github.com/Siddharth-Jaswal/Lumen-App/releases/latest">
-      <img src="https://img.shields.io/github/v/release/Siddharth-Jaswal/Lumen-App?style=flat-square&color=38BDF8" alt="Latest Release" />
+      <img src="https://img.shields.io/badge/release-v1.0.0-38BDF8?style=flat-square" alt="Latest Release" />
     </a>
   </p>
 </div>
