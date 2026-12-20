@@ -1,4 +1,4 @@
-﻿$ErrorActionPreference = "Stop"
+$ErrorActionPreference = "Stop"
 
 $repo = "Siddharth-Jaswal/Lumen-App"
 $installDir = Join-Path $env:LOCALAPPDATA "Lumen"
