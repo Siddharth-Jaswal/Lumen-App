@@ -49,13 +49,25 @@ Need to keep a chart, error message, code snippet, or color palette visible whil
 - **Scroll** over the note to fade its opacity in or out
 - **Hover** to reveal the close button (or press **middle-click** / **`Esc`** to dismiss)
 
+<p align="center">
+  <img src="assets/demos/sticky_screenshot.gif" width="820" alt="Floating sticky screenshot pinned on top while moving, resizing, adjusting opacity, and closing" />
+</p>
+
 ### Copy Text from Anywhere on Screen (OCR)
 Press **`Alt + Shift + T`** and draw a box over any image, video frame, PDF, or dialog window. Lumen instantly extracts the text and copies it to your clipboard — completely offline, with no data leaving your PC.
+
+<p align="center">
+  <img src="assets/demos/ocr.gif" width="820" alt="Offline screen OCR selecting text from a webpage and pasting it into Notepad" />
+</p>
 
 ### Smart Clipboard Stash
 Save only what actually matters — text snippets and screenshots — and organize them with your own tags.
 - Press **`Alt + Shift + S`** to save and tag whatever is currently on your clipboard.
 - Press **`Alt + Shift + V`** (or type **`c:`**) to search your saved items by tag and paste them right back into the app you were using.
+
+<p align="center">
+  <img src="assets/demos/clipboard_stash.gif" width="820" alt="Tagging and stashing a screenshot with Lumen, searching it by tag, and auto-pasting it into another app" />
+</p>
 
 ### Browser Tabs & Bookmarks — No Extensions Needed
 Jump directly to an open tab or saved bookmark across **Chrome, Edge, Brave, Vivaldi, Firefox, and Zen** without installing a single browser extension.
